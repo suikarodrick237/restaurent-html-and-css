@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Suika Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="suika.png" alt="Suika Logo" class="logo">
+            <h1 class="site-name">Suika</h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="order.html" class="nav-link order-btn">Order Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="order-section">
+        <div class="container">
+            <h2 class="animated-text">Place Your Order</h2>
+            <div class="order-content">
+                <form class="order-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Delivery Address</label>
+                        <textarea id="address" name="address" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="order-type">Order Type</label>
+                        <select id="order-type" name="order-type" required>
+                            <option value="">Select an option</option>
+                            <option value="delivery">Delivery</option>
+                            <option value="pickup">Pickup</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="food-items">Food Items</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="sushi" name="food" value="sushi">
+                                <label for="sushi">Sushi Platter</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="ramen" name="food" value="ramen">
+                                <label for="ramen">Tonkotsu Ramen</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="tempura" name="food" value="tempura">
+                                <label for="tempura">Vegetable Tempura</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="bento" name="food" value="bento">
+                                <label for="bento">Bento Box</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="sashimi" name="food" value="sashimi">
+                                <label for="sashimi">Fresh Sashimi</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dessert" name="food" value="dessert">
+                                <label for="dessert">Matcha Desserts</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="special-instructions">Special Instructions</label>
+                        <textarea id="special-instructions" name="special-instructions" rows="3"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="delivery-time">Preferred Delivery/Pickup Time</label>
+                        <input type="time" id="delivery-time" name="delivery-time" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="payment-method">Payment Method</label>
+                        <select id="payment-method" name="payment-method" required>
+                            <option value="">Select an option</option>
+                            <option value="cash">Cash on Delivery</option>
+                            <option value="card">Credit/Debit Card</option>
+                            <option value="online">Online Payment</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">Place Order</button>
+                </form>
+                <div class="order-image">
+                    <img src="https://via.placeholder.com/400x600?text=Our+Menu" alt="Menu">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="suika.png" alt="Suika Logo" class="logo">
+                    <h3>Suika</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#gallery">Gallery</a></li>
+                        <li><a href="order.html">Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact US</h4>
+                    <p>123 Sushi Street, Yaounde</p>
+                    <p>Phone: (237) 650-610-256</p>
+                    <p>Email: rodricksuika@28.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Suika Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
